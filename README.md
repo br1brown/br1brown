@@ -5,16 +5,11 @@
   <img alt="complicarmi la vita per semplificarmi la vita" src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=5000&center=true&vCenter=true&width=600&lines=complicarmi+la+vita+per+semplificarmi+la+vita&color=6F6519" />
 </picture>
 
-```txt
-Scrivo codice perché volevo fare l'inventore da piccolo
-e quindi... eccomi qui.
+Scrivo codice perché da piccolo volevo fare l'inventore, e quindi... eccomi qui.
 
-A volte faccio un esperimento solo a metà,
-perché nel frattempo mi è venuta un'idea migliore
-e ho mollato tutto e me lo scordo per tre anni.
+A volte un esperimento lo faccio solo a metà, perché nel frattempo mi è venuta un'idea migliore; mollo tutto e me lo scordo per tre anni.
 
 Va bene così, dai.
-```
 
 ## <img alt="" src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="20" /> Segni vitali
 
