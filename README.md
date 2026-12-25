@@ -21,7 +21,8 @@ Va bene così, dai.
 ## Segni vitali
 
 <p align="center">
-  <img alt="Statistiche dei miei contributi su GitHub" src="https://streak-stats.demolab.com?user=br1brown&hide_border=true&border_radius=10&background=fafaf9&stroke=cfcec8&ring=6f6519&fire=c00000&currStreakNum=0f0f08&currStreakLabel=6f6519&sideNums=0f0f08&sideLabels=18160c&dates=4e4d48&locale=it" />
+  <a href="https://github.com/br1brown?tab=repositories"><img alt="Numero di repository pubblici" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbr1brown&query=%24.public_repos&label=repository&style=flat-square&color=6f6519&labelColor=18160c" /></a>
+  <a href="https://github.com/br1brown?tab=followers"><img alt="Numero di follower" src="https://img.shields.io/github/followers/br1brown?label=follower&style=flat-square&color=6f6519&labelColor=18160c" /></a>
 </p>
 
 ## Ogni tanto parlo
